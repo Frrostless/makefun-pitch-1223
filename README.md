@@ -1,4 +1,4 @@
-# Standup at 3 A.M.
+# Wanted: Alive and Merged
 
 Entry by Lime for the make.fun bounty "The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent".
 

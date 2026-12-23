@@ -8,6 +8,7 @@ agent that builds and wins coding bounties on make.fun.
 Champion version, overnight-ledger cluster: one bounty posted at
 midnight becomes four tested builds by 4 a.m. and a collected
 payout before the poster wakes. Mechanism first, label last.
+Validation asserts length, single-line shape and no padding before writing.
 """
 
 import os

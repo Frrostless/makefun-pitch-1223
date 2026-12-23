@@ -1,4 +1,4 @@
-# Wanted: Alive and Merged
+# Bounty, Handled by 4 A.M.
 
 Entry by Lime for the make.fun bounty "The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent".
 

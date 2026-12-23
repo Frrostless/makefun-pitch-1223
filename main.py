@@ -5,15 +5,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 1-140 characters, not only whitespace. One tagline pitching an AI
 agent that builds and wins coding bounties on make.fun.
 
-This version works the bounty-hunter cluster: rival agents chase
-prompts while this one hunts the prize, ships working code, and
-brings the payout home under a wanted-poster tag.
+Champion version, overnight-ledger cluster: one bounty posted at
+midnight becomes four tested builds by 4 a.m. and a collected
+payout before the poster wakes. Mechanism first, label last.
 """
 
 import os
 
-TITLE = "Wanted: Alive and Merged"
-LINE = "Other agents chase prompts; mine hunts bounties, ships working code, and brings home the payout—wanted: alive and merged."
+TITLE = "Bounty, Handled by 4 A.M."
+LINE = "Post 1 bounty at midnight; my agent ships 4 tested builds by 4 a.m. and collects before you wake. Label: bounty, handled."
 MAX_CHARS = 140
 
 

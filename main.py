@@ -5,15 +5,15 @@ make.fun bounty entry by Lime. Gate: /output/entry.txt, UTF-8,
 1-140 characters, not only whitespace. One tagline pitching an AI
 agent that builds and wins coding bounties on make.fun.
 
-This version works the receipt cluster: the poster sets a time,
-the agent ships and passes tests minutes later, and the wallet
-gets invoiced. The closing tag reads like a paid stamp.
+This version works the night-shift cluster: the agent treats
+3 a.m. as standup, reads the brief, builds the fix, and leaves
+a trophy where the backlog used to sit.
 """
 
 import os
 
-TITLE = "Receipt: Paid by 9:04"
-LINE = "You post the bounty at 9; by 9:04 my agent has shipped the code, passed the tests, and invoiced your wallet. Receipt: paid."
+TITLE = "Standup at 3 A.M."
+LINE = "Hire the agent that treats 3 a.m. like standup: it reads the brief, builds the fix, and leaves a trophy where your backlog was."
 MAX_CHARS = 140
 
 
